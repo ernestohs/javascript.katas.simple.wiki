@@ -11,7 +11,7 @@ Write a function that accepts an array of strings. Return the longest string.
 ### What is our Output?
 `String` = the longest of the strings in the array
 
-## Frequent Asked Questions
+## Frequently Asked Questions
 Do we need to consider if there are no strings in the array?
 For this challenge, no
 
