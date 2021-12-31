@@ -5,10 +5,10 @@ Write a function that takes a string, and returns the character that is most com
 
 ## Approach
 What is our Input?
-String = one String
+`String` = one String
 
 What is Our Output?
-String = the single character that shows up the most in the given string
+`String` = the single character that shows up the most in the given string
 
 ## Frequently Asked Questions
 Do we need to consider if there is no string given?
